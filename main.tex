@@ -2,8 +2,6 @@
 % Resume in Latex
 % Author : Joe
 % Based on template by Jake Gutierrez
-% Supported by ChatGPT
-% Inspired by @tommy3322
 % License : MIT
 %------------------------
 
@@ -59,17 +57,17 @@
     \end{tabular*}\vspace{2pt}
 }
 \newcommand{\resumeDesc}[1]{
-  {#1\\ \vspace{2px}}
+  {#1\\ \vspace{1px}}
 }
 \newcommand{\resumeItem}[1]{
   \item{#1 \vspace{-2pt}}
 }
 
 \newcommand{\resumeItemListTitle}[1]{%
-  \vspace{0pt} \textbf{#1} \vspace{-2pt}%
+  \vspace{0pt} \textbf{#1} \vspace{-1pt}%
 }
-\newcommand{\resumeItemListStart}{\vspace{-4pt}\begin{itemize}[leftmargin=12px]}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListStart}{\vspace{-6pt}\begin{itemize}[leftmargin=12px]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-8pt}}
 
@@ -79,34 +77,82 @@
 %----------HEADING----------
 
 \begin{center}
-    \textbf{\Huge \scshape Vu Chi Cong} \par \vspace{1pt}
-    \small +84 35 997 1065 $|$ \href{mailto:joevu.work@gmail.com}{\underline{joevu.work@gmail.com}} $|$ 
-    \href{https://linkedin.com/in/jv98}{\underline{linkedin.com/in/jv98}} $|$
-    \href{https://congvc.com}{\underline{congvc.com}}
+    \textbf{\Huge \scshape Vu Chi Cong} \par \vspace{4pt}
+    {\large Full-Stack Developer} \par \vspace{4pt}
+    \small +84 35 997 1065 $|$ \small Hanoi, VN $|$ \href{mailto:congvu.work@gmail.com}{\underline{congvu.work@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/congvu98}{\underline{linkedin.com/in/congvu98}} $|$
+    \href{https://joevuportfolio.vercel.app}{\underline{joevuportfolio.vercel.app}} 
+    
+    
 \end{center}
 
 %-----------SUMMARY-----------
 \section{Summary}
-\resumeDesc{5+ years of experience in web and mobile development with Node.js, React, and Next.js, focusing on optimizing backend processes, enhancing UI/UX, and collaborating with cross-functional teams in product development. Experienced in working on various application models, from startups to mid-sized and large-scale projects.}
+\resumeDesc{6+ years of experience in web and mobile development with Node.js, React, and Next.js, focusing on optimizing backend processes, enhancing UI/UX, and collaborating with cross-functional teams in product development. Experienced in working on various application models, from startups to mid-sized and large-scale projects.}
+
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{tabularx}{\textwidth}{>{\bfseries}l @{\hskip 10pt} X}
+  Programming Languages & TypeScript, JavaScript, .Net Core. \\
+  Frontend Development & React.js, React Native, Next.js, Tailwind CSS, Mobile-First, Responsive Design. \\
+  Backend Development & Node.js, Express.js. \\
+  Databases & MongoDB, MySQL, Redis. \\
+  Tools \& Platform & Docker, Heroku, Vercel, AWS. \\
+
+  Languages & {English (Intermediate), Vietnamese (Native)}
+\end{tabularx}
 
 
 %-----------EXPERIENCE-----------
 \section{Work Experience}
 \resumeSubHeadingListStart
 \resumeEntry
-  {GK-Team (Remote)}{Feb 2023 - Dec 2024}
+  {Ewoosoft}{Jan 2026 - Present}
+  {Full-Stack Developer}
+  \resumeDesc{Maintaining and enhancing healthcare systems for clinic and patient management using Next.js and NestJS.}
+  \resumeDesc{Domains: Healthcare.}
+  \resumeItemListStart
+    \resumeItem{Maintained NestJS microservices for clinic operations and patient data management, keeping daily workflows running smoothly.}
+    \resumeItem{Handled bug fixes, performance improvements, and day-to-day service monitoring for production systems.}
+    \resumeItem{Developed and maintained Next.js features for internal management workflows and operational dashboards.}
+    \resumeItem{Collaborated with cross-functional team members to deliver feature updates and maintain service quality.}
+  \resumeItemListEnd
+  \resumeDesc{Technical Stack: Next.js, NestJS.}
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
+\resumeSubHeadingListStart
+\resumeEntry
+  {GK-Team (Freelance)}{Feb 2023 - Nov 2025}
   {Full-Stack Developer}
   \resumeDesc{Collaborated with clients in Vietnam and the United States to deliver scalable web and mobile applications.}
   \resumeDesc{Domains: Blockchain (ICO), Fitness.}
   \resumeItemListStart
     \resumeItem{Achieved 78+\% productivity in a fully remote environment, contributed to successful delivery of 5+ projects.}
     \resumeItem{Built and optimized backend services using Node.js, PostgreSQL and MongoDB, while also contributing to .NET Core projects using Entity Framework.}
-    \resumeItem{Developed solidity-based purchase systems, successfully deploying 3+ projects.}
+    \resumeItem{Implemented solidity-based purchase systems, successfully deploying 3+ projects.}
     \resumeItem{Developed responsive, mobile-first landing pages from Figma designs, focusing on mobile-first design and aligning closely with client requirements.}
     \resumeItem{Provided client support to ensure system reliability and timely issue resolution, quickly addressing concerns.}
     \resumeItem{Developed mobile applications using Expo, authored technical docs, and implemented CI/CD on Azure, improving deployment efficiency and reliability.}
+    \resumeItem{Architected a chat widget for shopify stores using Node.js, React.js, and AWS.}
+    \resumeItem{Developed a full-stack multi-service platform combining Node.js/TypeScript, Next.js and Python microservices for binary file parsing, data processing, and analytics with RBAC.}
   \resumeItemListEnd
-  \resumeDesc{Technical Stack: Node.js, .Net Core, MongoDB, React, Next.js, Solidity, Docker, Vercel.}
+  \resumeDesc{Technical Stack: Node.js, .Net Core, MongoDB, React, Next.js, Solidity, Docker, Vercel, Shopify.}
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
+\resumeSubHeadingListStart
+\resumeEntry
+  {Roshi - Singapore’s Loan Marketplace}{Apr 2025 - Jul 2025}
+  {Full-Stack Developer}
+  \resumeDesc{A Singapore-based fintech startup connecting borrowers with lenders through a digital lending platform.}
+  \resumeDesc{Domains: Fintech}
+  \resumeItemListStart
+    \resumeItem{Participated in the development of core web applications with integrated Role-Based Access Control (RBAC) for admin, borrower, and lender.}
+    \resumeItem{Built a tool to fetch CVs from the HR platform and use ChatGPT and Gemini to parse and scope key profile data, syncing results to Google Sheets.}
+    \resumeItem{Forked the Singapore version to build a localized Vietnamese version with redesigned UI and adapted loan workflows.}
+    \resumeItem{Used the existing React codebase with CapacitorJS to build and deploy a cross-platform mobile app for Android and iOS.}
+  \resumeItemListEnd
+  \resumeDesc{Technical Stack: Node.js, Prisma, React.}
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
 \resumeSubHeadingListStart
@@ -139,60 +185,69 @@
   \resumeDesc{Technical Stack: React Native.}
 \resumeSubHeadingListEnd
 
-%-----------SKILLS-----------
-\section{Technical Skills}
-\begin{tabularx}{\textwidth}{>{\bfseries}l @{\hskip 10pt} X}
-  Languages & TypeScript, JavaScript, .Net Core. \\
-  Frontend Development & React.js, React Native, Next.js, Tailwind CSS, Mobile-First, Responsive Web Design. \\
-  Backend Development & Node.js, Express.js, RabbitMQ, gRPC, Elasticsearch. \\
-  Databases & MongoDB, MySQL, Redis. \\
-  Tools \& Platnform & Docker, Heroku, Vercel, AWS(EC2). \\
-\end{tabularx}
-
 %-----------EDUCATION-----------
 \section{Education}
 \resumeSubHeadingListStart
 \resumeEntry
   {ITPlus Academy}{Aug 2016 - Mar 2018}
   {Software development course for website and mobile application development}
-\resumeItemListTitle{Languages:} 
-\par
-\resumeDesc{English (Intermediate - needs improvement in Speaking), Vietnamese (Native)}
-  
 \resumeSubHeadingListEnd
-
-%-----------GROWING PROJECTS-----------
-\section{Growing Project}
-\resumeDesc{A project I’m developing to showcase in my portfolio}
-\resumeSubHeadingListStart
-\resumeProjectTitle{The Shopi}{(Scalable e-commerce platform with microservices architecture)}
-\resumeDesc{An e-commerce platform built with a microservices architecture. It is designed to handle essential workflows such as user authentication, product management, cart operations, order processing, and real-time communication.}
-\resumeDesc{The project is powered entirely by Node.js, with a hybrid API Gateway that uses HTTP for client-facing requests and gRPC for service-to-service communication.}
-\resumeItemListTitle{Main Features:} (Focus: Backend)
-\resumeItemListStart
-    \resumeItem{Microservices Architecture: Separate services for features communicating via gRPC and RabbitMQ. Containerized with Docker for deployment flexibility.}
-    \resumeItem{Authentication: Supports OAuth (GitHub SSO) and email-password authentication with JWT, Key-Token, Fingerprint, and RBAC for secure multi-device refresh tokens.}
-    \resumeItem{High performance Search: Utilizes Elasticsearch for fast object searching, syncing data whenever a new object is added/updated.}
-    \resumeItem{Real-time Communication: A Socket service handles connections for chat and presence status.}
-    \resumeItem{Asynchronous Event Handling: RabbitMQ for handling events like object create/updates, authentication requirements, and payment confirmations, etc.}
-    \resumeItem{Modern Frontend: Built with Next.js and Shadcn/ui for SSR and a flexible, customizable component system.}
-\resumeItemListEnd
-\resumeItemListTitle{Technical Stack:}
-\resumeItemListStart
-    \resumeItem{Backend: Node.js, Express.js, TypeORM, Elasticsearch.}
-    \resumeItem{Frontend: Next.js, Shadcn.}
-    \resumeItem{Database: MongoDB, MySQL, Redis.}
-    \resumeItem{Messaging: RabbitMQ, gRPC.}
-    \resumeItem{Infrastructure: Docker, K8s.}
-\resumeItemListEnd
-\resumeItemListTitle{Objective:} Build a scalable e-commerce system with microservices architecture, as a way to gain experience with large projects due to limited time working on them in a job. Future enhancements will include GraphQL, a Recommendation System, Load Balancing, ELS Stack, CI/CD with Kubernetes and Jenkins, and a fully developed frontend.
-\par
-\noindent\textbf{Source:} \url{github.com/cngvc/theshopi}
-\resumeSubHeadingListEnd
-
 
 %-----------PARTICIPATED PROJECTS-----------
 \section{Participated Projects}
+\resumeSubHeadingListStart
+\resumeProjectTitle{CleverDent}{(Dental Clinic Management Platform)}
+\resumeDesc{A clinic management platform that supports patient records, appointment workflows, and operational management for dental clinics.}
+\resumeItemListTitle{Team Composition:} 8 (Backend, Frontend, QA, and PM)
+\par
+\resumeItemListTitle{My Responsibility:} (Full-Stack)
+\resumeItemListStart
+    \resumeItem{Maintained and enhanced NestJS microservices for clinic, patient, and appointment management flows.}
+    \resumeItem{Built and improved Next.js features for internal dashboards used by clinic staff in daily operations.}
+    \resumeItem{Handled production bug fixes and performance tuning to support smooth day-to-day platform usage.}
+    \resumeItem{Collaborated with product and QA to deliver feature updates and keep releases on schedule.}
+\resumeItemListEnd
+\resumeItemListTitle{Technical Stack:} Next.js, NestJS.
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
+\resumeSubHeadingListStart
+\resumeProjectTitle{Shopify Chat Widget}{}
+\resumeDesc{A chat widget for a Shopify store with an AI model that helps customers find what they want.}
+\resumeItemListTitle{Team Composition:} 1
+\par
+\resumeItemListTitle{My Responsibility:} (Full-Stack)
+\resumeItemListStart
+    \resumeItem{Built the system using Node.js, React for the widget and Next.js for the admin dashboard.}
+    \resumeItem{Implemented CI/CD pipelines using GitHub Actions to deploy backend services to AWS EC2 and automatically build and upload widget assets to S3.}
+    \resumeItem{Synchronized data from a MySQL container running on AWS EC2 into DynamoDB for consumption by the AI model, which is handled on the client side.}
+\resumeItemListEnd
+\resumeItemListTitle{Achievements:}
+\resumeItemListStart
+    \resumeItem{Trained the client on usage, deployment, and maintenance to enable smooth handover and minimize support.}
+\resumeItemListEnd
+\resumeItemListTitle{Technical Stack:} React, Node.js.
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
+\resumeSubHeadingListStart
+\resumeProjectTitle{Roshi}{(Singapore’s Loan Marketplace)}
+\resumeDesc{A platform that connects borrowers with lenders to simplify and streamline the lending process.}
+\resumeItemListTitle{Team Composition:} 6 (Developers, Designer and QA)
+\par
+\resumeItemListTitle{My Responsibility:} (Full-Stack)
+\resumeItemListStart
+    \resumeItem{Maintained and improved UI/UX web applications for admin, borrower, and lender.}
+    \resumeItem{Implemented end-to-end tests using Playwright to validate core application flows (e.g., loan application), and integrated them into GitHub Actions for automated testing in CI/CD.}
+    \resumeItem{Created a Vietnamese localized version of the platform with a redesigned UI and updated applying workflows based on local market needs.}
+    \resumeItem{Reused the existing React web codebase with CapacitorJS to build a cross-platform mobile app for both Android and iOS.}
+\resumeItemListEnd
+\resumeItemListTitle{Achievements:}
+\resumeItemListStart
+    \resumeItem{Quickly onboarded and contributed to the production codebase.}
+    \resumeItem{Resolved UI issues and fixed bugs across role-based dashboards to improve UI/UX consistency.}
+\resumeItemListEnd
+\resumeItemListTitle{Technical Stack:} React, Node.js, Prisma, Capacitorjs.
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
 \resumeSubHeadingListStart
 \resumeProjectTitle{Blockchain Project}{(ICO Token)}
 \resumeDesc{Built a platform to facilitate token pre-sales, integrating blockchain technology and third-party services for efficient and user-friendly digital asset management.}
@@ -232,7 +287,6 @@
 \resumeItemListTitle{Technical Stack:} React Native, Expo Go, Azure Portal, Azure Pipelines.
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
-
 \resumeSubHeadingListStart
 \resumeProjectTitle{GrapeSEED Connect}{(Stream Learning Platform)}
 \resumeDesc{An online platform designed to enhance student-teacher interaction through real-time video streaming, improving the overall online learning experience.}
@@ -251,7 +305,6 @@
 \resumeItemListTitle{Technical Stack:} Vue, React Native, Agora SDK, Zoom SDK, .NET Core.
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
-
 \resumeSubHeadingListStart
 \resumeProjectTitle{Work Management}{(Projects Management)}
 \resumeDesc{Managed software projects, overseeing tasks, processes, and deliverables.}
@@ -270,7 +323,6 @@
 \resumeItemListTitle{Technical Stack:} React, React Native, Groovy.
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
-
 \resumeSubHeadingListStart
 \resumeProjectTitle{Dance School}{(School Management)}
 \resumeDesc{A comprehensive school management system designed to efficiently manage classrooms, students, schedules, and includes reminder functionalities.}
@@ -288,7 +340,6 @@
 \resumeItemListTitle{Technical Stack:} React, React Native, .NET Core.
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
-
 \resumeSubHeadingListStart
 \resumeProjectTitle{Miles At Sea}{(Travel Tracking)}
 \resumeDesc{An app for tracking travel distance and earning rewards through quest completion.}
@@ -307,7 +358,6 @@
 \resumeItemListTitle{Technical Stack:} React Native, Google Maps API.
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
-
 \resumeSubHeadingListStart
 \resumeProjectTitle{Osouji}{(Cleaner Booking)}
 \resumeDesc{A job marketplace focused on services related to house cleaning and hotels, integrating payment systems and providing directions for seamless transactions.}
@@ -326,7 +376,6 @@
 \resumeItemListTitle{Technical Stack:} React Native.
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
-
 \resumeSubHeadingListStart
 \resumeProjectTitle{Vio Studio}{(Event Information Platform)}
 \resumeDesc{A platform aimed at providing students with information about current and upcoming events in their vicinity.}
@@ -362,11 +411,11 @@
 \resumeItemListEnd
 \resumeItemListTitle{Objective:} Created a responsive and visually appealing website to showcase my projects, skills, and experience.
 \par
-\resumeItemListTitle{Technical Stack:} React, Tailwind CSS, Shadcn
+\resumeItemListTitle{Technical Stack:} React, Tailwind CSS, Shadcn.
+\par
+\noindent\textbf{Source:} \url{github.com/cngvc/joes-portfolio} | \url{joevuportfolio.vercel.app}
 \resumeSubHeadingListEnd
-\noindent\textbf{Source:} \url{github.com/cngvc/joes-portfolio} | \url{congvc.com}
 \noindent\rule{\textwidth}{0.4pt}
-
 \resumeSubHeadingListStart
 \resumeProjectTitle{MEME Network}{(Presale Token on Sepolia Testnet)}
 \resumeDesc{A decentralized application (DApp) that combines a React frontend with a smart contract using Solidity, allowing users to interact with the Ethereum blockchain.}
@@ -382,8 +431,33 @@
 \par
 \resumeItemListTitle{Technical Stack:} React, Tailwind CSS, Solidity, Hardhat, Rainbow, Ethers.js.
 \par
-\noindent\textbf{Source:} \url{github.com/cngvc/simple-token-presale} | \url{meme-network.congvc.com}
-
+\noindent\textbf{Source:} \url{github.com/cngvc/simple-token-presale} | \url{meme-network-coral.vercel.app}
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
+\resumeSubHeadingListStart
+\resumeProjectTitle{The Shopi}{(Scalable e-commerce platform with microservices architecture)}
+\resumeDesc{An e-commerce platform built with a microservices architecture. It is designed to handle essential workflows such as user authentication, product management, cart operations, order processing, and real-time communication.}
+\resumeDesc{The project is powered entirely by Node.js, with a hybrid API Gateway that uses HTTP for client-facing requests and gRPC for service-to-service communication.}
+\resumeItemListTitle{Main Features:} (Focus: Backend)
+\resumeItemListStart
+    \resumeItem{Microservices Architecture: Separate services for features communicating via gRPC and RabbitMQ. Containerized with Docker for deployment flexibility.}
+    \resumeItem{Authentication: Supports OAuth (GitHub SSO) and email-password authentication with JWT, Key-Token, Fingerprint, and RBAC for secure multi-device refresh tokens.}
+    \resumeItem{High performance Search: Utilizes Elasticsearch for fast object searching, syncing data whenever a new object is added/updated.}
+    \resumeItem{Real-time Communication: A Socket service handles connections for chat and presence status.}
+    \resumeItem{Asynchronous Event Handling: RabbitMQ for handling events like object create/updates, authentication requirements, and payment confirmations, etc.}
+    \resumeItem{Modern Frontend: Built with Next.js and Shadcn/ui for SSR and a flexible, customizable component system.}
+\resumeItemListEnd
+\resumeItemListTitle{Technical Stack:}
+\resumeItemListStart
+    \resumeItem{Backend: Node.js, Express.js, TypeORM, Elasticsearch.}
+    \resumeItem{Frontend: Next.js, Shadcn.}
+    \resumeItem{Database: MongoDB, MySQL, Redis.}
+    \resumeItem{Messaging: RabbitMQ, gRPC.}
+    \resumeItem{Infrastructure: Docker, K8s.}
+\resumeItemListEnd
+\resumeItemListTitle{Objective:} Build a scalable e-commerce system with microservices architecture, as a way to gain experience with large projects due to limited time working on them in a job. Future enhancements will include GraphQL, a Recommendation System, Load Balancing, ELS Stack, CI/CD with Kubernetes and Jenkins, and a fully developed frontend.
+\par
+\noindent\textbf{Source:} \url{github.com/cngvc/theshopi}
 \resumeSubHeadingListEnd
 
 %-------------------------------------------
