@@ -20,7 +20,9 @@
 \usepackage{tabularx}
 \usepackage{amsmath}
 \usepackage{hyperref}
-\input{glyphtounicode}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
 
 % Adjust margins
 \addtolength{\oddsidemargin}{-0.5in}
@@ -57,7 +59,7 @@
     \end{tabular*}\vspace{2pt}
 }
 \newcommand{\resumeDesc}[1]{
-  {#1\\ \vspace{1px}}
+  {#1\\ \vspace{0.75bp}}
 }
 \newcommand{\resumeItem}[1]{
   \item{#1 \vspace{-2pt}}
@@ -66,7 +68,7 @@
 \newcommand{\resumeItemListTitle}[1]{%
   \vspace{0pt} \textbf{#1} \vspace{-1pt}%
 }
-\newcommand{\resumeItemListStart}{\vspace{-6pt}\begin{itemize}[leftmargin=12px]}
+\newcommand{\resumeItemListStart}{\vspace{-6pt}\begin{itemize}[leftmargin=9bp]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-8pt}}
@@ -113,12 +115,26 @@
   \resumeDesc{Maintaining and enhancing healthcare systems for clinic and patient management using Next.js and NestJS.}
   \resumeDesc{Domains: Healthcare.}
   \resumeItemListStart
-    \resumeItem{Maintained NestJS microservices for clinic operations and patient data management, keeping daily workflows running smoothly.}
-    \resumeItem{Handled bug fixes, performance improvements, and day-to-day service monitoring for production systems.}
-    \resumeItem{Developed and maintained Next.js features for internal management workflows and operational dashboards.}
-    \resumeItem{Collaborated with cross-functional team members to deliver feature updates and maintain service quality.}
+    \resumeItem{Maintained NestJS microservices for clinic operations and patient data management.}
+    \resumeItem{Resolved production bugs, tuned service performance, and monitored healthcare services.}
+    \resumeItem{Built Next.js dashboards and management features that clinic staff use in daily operations.}
+    \resumeItem{Delivered feature updates with product and QA while keeping releases on schedule.}
   \resumeItemListEnd
   \resumeDesc{Technical Stack: Next.js, NestJS.}
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
+\resumeSubHeadingListStart
+\resumeEntry
+  {Upwork Client (Freelance)}{Mar 2026 - Present}
+  {Vibe Coder}
+  \resumeDesc{Built the backend for CareTrace, a clinical data platform.}
+  \resumeDesc{Domains: Healthcare.}
+  \resumeItemListStart
+    \resumeItem{Used OpenAI Codex to turn initial requirements into working FastAPI endpoints and automated deployment workflows.}
+    \resumeItem{Built APIs for patient records, provider access, and wearable data, plus AWS pipelines for lab results and clinical images.}
+    \resumeItem{Implemented role-based access, patient assignment checks, audit logging, and KMS-encrypted image storage.}
+  \resumeItemListEnd
+  \resumeDesc{Technical Stack: OpenAI Codex, Python, FastAPI, PostgreSQL, AWS (S3, SQS, Lambda, KMS).}
 \resumeSubHeadingListEnd
 \noindent\rule{\textwidth}{0.4pt}
 \resumeSubHeadingListStart
@@ -128,14 +144,14 @@
   \resumeDesc{Collaborated with clients in Vietnam and the United States to deliver scalable web and mobile applications.}
   \resumeDesc{Domains: Blockchain (ICO), Fitness.}
   \resumeItemListStart
-    \resumeItem{Achieved 78+\% productivity in a fully remote environment, contributed to successful delivery of 5+ projects.}
-    \resumeItem{Built and optimized backend services using Node.js, PostgreSQL and MongoDB, while also contributing to .NET Core projects using Entity Framework.}
-    \resumeItem{Implemented solidity-based purchase systems, successfully deploying 3+ projects.}
-    \resumeItem{Developed responsive, mobile-first landing pages from Figma designs, focusing on mobile-first design and aligning closely with client requirements.}
-    \resumeItem{Provided client support to ensure system reliability and timely issue resolution, quickly addressing concerns.}
-    \resumeItem{Developed mobile applications using Expo, authored technical docs, and implemented CI/CD on Azure, improving deployment efficiency and reliability.}
-    \resumeItem{Architected a chat widget for shopify stores using Node.js, React.js, and AWS.}
-    \resumeItem{Developed a full-stack multi-service platform combining Node.js/TypeScript, Next.js and Python microservices for binary file parsing, data processing, and analytics with RBAC.}
+    \resumeItem{Contributed to the delivery of 5+ projects for clients in Vietnam and the United States while achieving 78+\% productivity in a fully remote role.}
+    \resumeItem{Built and optimized Node.js services backed by PostgreSQL and MongoDB, and contributed to .NET Core services using Entity Framework.}
+    \resumeItem{Implemented Solidity purchase flows and deployed them across 3+ projects.}
+    \resumeItem{Turned Figma designs into responsive, mobile-first landing pages.}
+    \resumeItem{Investigated and resolved client-reported issues to keep deployed applications running.}
+    \resumeItem{Built Expo mobile apps and automated deployments with Azure Pipelines, documenting the deployment workflow for the team.}
+    \resumeItem{Built a Shopify chat widget with React, Node.js, and AWS to help shoppers find products.}
+    \resumeItem{Built a platform with Node.js, TypeScript, Next.js, and Python services for binary file parsing, data processing, analytics, and role-based access control.}
   \resumeItemListEnd
   \resumeDesc{Technical Stack: Node.js, .Net Core, MongoDB, React, Next.js, Solidity, Docker, Vercel, Shopify.}
 \resumeSubHeadingListEnd
@@ -147,10 +163,10 @@
   \resumeDesc{A Singapore-based fintech startup connecting borrowers with lenders through a digital lending platform.}
   \resumeDesc{Domains: Fintech}
   \resumeItemListStart
-    \resumeItem{Participated in the development of core web applications with integrated Role-Based Access Control (RBAC) for admin, borrower, and lender.}
-    \resumeItem{Built a tool to fetch CVs from the HR platform and use ChatGPT and Gemini to parse and scope key profile data, syncing results to Google Sheets.}
-    \resumeItem{Forked the Singapore version to build a localized Vietnamese version with redesigned UI and adapted loan workflows.}
-    \resumeItem{Used the existing React codebase with CapacitorJS to build and deploy a cross-platform mobile app for Android and iOS.}
+    \resumeItem{Developed web features with role-based access controls for 3 user groups: administrators, borrowers, and lenders.}
+    \resumeItem{Automated CV data extraction from an HR platform with ChatGPT and Gemini, syncing structured candidate profiles to Google Sheets.}
+    \resumeItem{Localized the Singapore lending platform for Vietnam by redesigning the interface and adapting loan application workflows.}
+    \resumeItem{Deployed mobile apps for Android and iOS from a shared React codebase using Capacitor.}
   \resumeItemListEnd
   \resumeDesc{Technical Stack: Node.js, Prisma, React.}
 \resumeSubHeadingListEnd
@@ -162,11 +178,11 @@
   \resumeDesc{Collaborated with clients across Sweden, India, and Europe to deliver reliable web and mobile solutions.}
   \resumeDesc{Domains: Education, Project Management.}
   \resumeItemListStart
-    \resumeItem{Conducted code reviews, built foundations for 5+ projects, mentored interns during development, and participated in 10+ projects.}
-    \resumeItem{Designed and maintained a mobile app for teachers to manage students and classes, along with a custom CMS for employee and session management, with 15+ teachers actively using the apps.}
-    \resumeItem{Developed real-time web and mobile apps to enhance student-teacher interaction, which were also utilized for daily team meetings during the development phase.}
-    \resumeItem{Worked on .NET Core for various backend tasks and contributed to developing 3+ projects before transitioning to Node.js, where I expanded my backend development skills.}
-    \resumeItem{Partnered onsite with client companies for six months and contributed to 2 major app deployments.}
+    \resumeItem{Contributed to 10+ projects, laid the technical groundwork for 5+, and mentored interns through code reviews.}
+    \resumeItem{Built and maintained a class management app and a custom CMS for employee and session management, with 15+ teachers actively using the apps.}
+    \resumeItem{Built real-time communication features across web and mobile for student–teacher interaction and daily team meetings.}
+    \resumeItem{Contributed to 3+ projects on .NET Core before moving into Node.js backend development.}
+    \resumeItem{Worked onsite with clients for 6 months and contributed to 2 major app deployments.}
   \resumeItemListEnd
   \resumeDesc{Technical Stack: Node.js, .Net Core, MsSQL, React, React Native, Docker, AWS(EC2).}
 \resumeSubHeadingListEnd
@@ -178,9 +194,9 @@
   \resumeDesc{Collaborated with Japanese clients to deliver high-quality mobile solutions.}
   \resumeDesc{Domains: Service Industry.}
   \resumeItemListStart
-    \resumeItem{Developed a cleaner booking app featuring payment processing, real-time chat, and location-based services with map integration.}
-    \resumeItem{Worked closely with design and testing teams to ensure seamless functionality and an optimal user experience.}
-    \resumeItem{Gained backend experience by contributing to small backend tasks, supporting the backend development alongside the team.}
+    \resumeItem{Built React Native features for a cleaner booking app, including payments, real-time chat, and map-based services.}
+    \resumeItem{Worked with designers and QA to refine and test mobile booking workflows.}
+    \resumeItem{Contributed to backend tasks alongside the team during mobile development.}
   \resumeItemListEnd
   \resumeDesc{Technical Stack: React Native.}
 \resumeSubHeadingListEnd
@@ -196,16 +212,28 @@
 %-----------PARTICIPATED PROJECTS-----------
 \section{Participated Projects}
 \resumeSubHeadingListStart
+\resumeProjectTitle{CareTrace}{(Clinical Data Platform)}
+\resumeItemListTitle{Role:} Vibe Coder
+\resumeItemListStart
+    \resumeItem{Built the backend from scratch with OpenAI Codex, taking it from initial requirements to working APIs and automated deployment workflows.}
+    \resumeItem{Built REST APIs for patient records, provider access, and wearable data ingestion, plus asynchronous pipelines for lab results and clinical images using AWS S3, SQS, and Lambda.}
+    \resumeItem{Implemented role-based access, patient assignment checks, audit logging, and KMS-encrypted image storage.}
+\resumeItemListEnd
+\resumeItemListTitle{Technical Stack:} OpenAI Codex, Python, FastAPI, PostgreSQL, AWS.
+\resumeSubHeadingListEnd
+\noindent\rule{\textwidth}{0.4pt}
+\resumeSubHeadingListStart
 \resumeProjectTitle{CleverDent}{(Dental Clinic Management Platform)}
 \resumeDesc{A clinic management platform that supports patient records, appointment workflows, and operational management for dental clinics.}
 \resumeItemListTitle{Team Composition:} 8 (Backend, Frontend, QA, and PM)
 \par
 \resumeItemListTitle{My Responsibility:} (Full-Stack)
 \resumeItemListStart
-    \resumeItem{Maintained and enhanced NestJS microservices for clinic, patient, and appointment management flows.}
-    \resumeItem{Built and improved Next.js features for internal dashboards used by clinic staff in daily operations.}
-    \resumeItem{Handled production bug fixes and performance tuning to support smooth day-to-day platform usage.}
-    \resumeItem{Collaborated with product and QA to deliver feature updates and keep releases on schedule.}
+    \resumeItem{Maintained NestJS microservices across 3 workflows: clinic operations, patient records, and appointments.}
+    \resumeItem{Built Next.js dashboard features that clinic staff use in daily operations.}
+    \resumeItem{Fixed production bugs and tuned performance in a cross-functional team of 8.}
+    \resumeItem{Coordinated feature releases with product and QA to keep delivery on schedule.}
+    \resumeItem{Increased feature delivery speed by more than 50\% using the company’s GitHub Copilot Enterprise.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} Next.js, NestJS.
 \resumeSubHeadingListEnd
@@ -217,13 +245,13 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Full-Stack)
 \resumeItemListStart
-    \resumeItem{Built the system using Node.js, React for the widget and Next.js for the admin dashboard.}
-    \resumeItem{Implemented CI/CD pipelines using GitHub Actions to deploy backend services to AWS EC2 and automatically build and upload widget assets to S3.}
-    \resumeItem{Synchronized data from a MySQL container running on AWS EC2 into DynamoDB for consumption by the AI model, which is handled on the client side.}
+    \resumeItem{Built the Shopify storefront widget in React, the admin dashboard in Next.js, and the backend in Node.js as the sole developer.}
+    \resumeItem{Automated 2 release workflows with GitHub Actions: deploying services to EC2 and building and publishing widget assets to S3.}
+    \resumeItem{Synced MySQL data from EC2 to DynamoDB for use by the client-side AI model.}
 \resumeItemListEnd
 \resumeItemListTitle{Achievements:}
 \resumeItemListStart
-    \resumeItem{Trained the client on usage, deployment, and maintenance to enable smooth handover and minimize support.}
+    \resumeItem{Trained the client to use, deploy, and maintain the widget independently after handover.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React, Node.js.
 \resumeSubHeadingListEnd
@@ -235,15 +263,14 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Full-Stack)
 \resumeItemListStart
-    \resumeItem{Maintained and improved UI/UX web applications for admin, borrower, and lender.}
-    \resumeItem{Implemented end-to-end tests using Playwright to validate core application flows (e.g., loan application), and integrated them into GitHub Actions for automated testing in CI/CD.}
-    \resumeItem{Created a Vietnamese localized version of the platform with a redesigned UI and updated applying workflows based on local market needs.}
-    \resumeItem{Reused the existing React web codebase with CapacitorJS to build a cross-platform mobile app for both Android and iOS.}
+    \resumeItem{Improved web workflows across 3 role-based dashboards for administrators, borrowers, and lenders.}
+    \resumeItem{Automated end-to-end testing for core lending workflows in GitHub Actions using Playwright.}
+    \resumeItem{Adapted the interface and loan application flow for borrowers in Vietnam.}
+    \resumeItem{Reused the React web codebase in Capacitor to deliver apps for Android and iOS.}
 \resumeItemListEnd
 \resumeItemListTitle{Achievements:}
 \resumeItemListStart
-    \resumeItem{Quickly onboarded and contributed to the production codebase.}
-    \resumeItem{Resolved UI issues and fixed bugs across role-based dashboards to improve UI/UX consistency.}
+    \resumeItem{Resolved UI bugs across 3 role-based dashboards to provide a more consistent experience.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React, Node.js, Prisma, Capacitorjs.
 \resumeSubHeadingListEnd
@@ -255,14 +282,13 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Full-Stack)
 \resumeItemListStart
-    \resumeItem{Smart Contract Integration: Designed and implemented smart contracts for presale token purchases.}
-    \resumeItem{Full-Stack Development: Developed a landing page, client dashboard, and admin dashboard using React. Built a Node.js backend server to manage operations, supporting over 4,000 users.}
-    \resumeItem{Supported the pre-sale process, helping the platform raise over \$300,000 in funds.}
+    \resumeItem{Implemented and tested Solidity contracts that enabled buyers to purchase presale tokens.}
+    \resumeItem{Built 3 React interfaces and a Node.js backend that supported 4,000+ users.}
+    \resumeItem{Supported the token presale that raised more than \$300,000.}
 \resumeItemListEnd
 \resumeItemListTitle{Achievements:}
 \resumeItemListStart
-    \resumeItem{Quickly adapted to blockchain's fast-paced environment, ensuring smart contracts were thoroughly tested before deployment.}
-    \resumeItem{Provided responsive customer support, assisting users with their needs.}
+    \resumeItem{Assisted users with questions and issues during the presale.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React, Node.js, Solidity.
 \resumeSubHeadingListEnd
@@ -274,15 +300,13 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Focus: Frontend, Support: Backend)
 \resumeItemListStart
-    \resumeItem{Frontend Development: Developed the mobile UI to enhance UX, implemented OAuth2 authentication with Azure and integrated a custom login/signup template for Azure authentication.}
-    \resumeItem{Backend Integration: Collaborated with the backend team to ensure seamless API integration. Supported and contributed to writing CRUD operations for content management. }
-    \resumeItem{Azure API Research: Researched Azure Portal APIs, authored detailed integration documents for the team, and implemented Azure Pipelines to reduce deployment time.}
+    \resumeItem{Built the React Native workout interface and integrated Azure OAuth 2.0 with custom sign-in and sign-up screens.}
+    \resumeItem{Integrated the mobile app with backend APIs and implemented content management operations with the backend team.}
+    \resumeItem{Documented Azure API integration for the development team.}
 \resumeItemListEnd
 \resumeItemListTitle{Achievements:}
 \resumeItemListStart
-    \resumeItem{Gained experience in following a structured development process to ensure accuracy and efficiency.}
-    \resumeItem{Contributed to writing documentation and researching Azure APIs, improving backend processes.}
-    \resumeItem{Implemented Azure Pipelines, reducing deployment time and increasing workflow efficiency.}
+    \resumeItem{Shortened deployment time by automating releases through Azure Pipelines.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React Native, Expo Go, Azure Portal, Azure Pipelines.
 \resumeSubHeadingListEnd
@@ -294,13 +318,12 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Focus: Frontend, Support: Backend)
 \resumeItemListStart
-    \resumeItem{Frontend Development: Led the frontend development using React Native and Vue, focusing on UI/UX and real-time video streaming feature. Made sure web and mobile work smoothly together.}
-    \resumeItem{Backend Contribution: Collaborated with client's backend team to contribute for BE real-time features.}
+    \resumeItem{Led frontend development in React Native and Vue for live classes on mobile and web.}
+    \resumeItem{Worked with the client's backend team to implement server-side support for real-time features.}
 \resumeItemListEnd
 \resumeItemListTitle{Achievements:}
 \resumeItemListStart
-    \resumeItem{Improved cross-company collaboration by working with different teams to streamline workflows.}
-    \resumeItem{Enhanced real-time video streaming experience for students and teachers using Agora SDK and Zoom SDK.}
+    \resumeItem{Integrated Agora and Zoom SDKs to support live video sessions for students and teachers.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} Vue, React Native, Agora SDK, Zoom SDK, .NET Core.
 \resumeSubHeadingListEnd
@@ -312,13 +335,9 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Full-Stack)
 \resumeItemListStart
-    \resumeItem{Project Lifecycle Management: Coordinated team members through all phases of the project lifecycle, including planning, development, and deployment.}
-    \resumeItem{Frontend and Mobile Development: Contributed to frontend and mobile development, implementing key features and ensuring smooth UX.}
-    \resumeItem{Collaboration: Worked closely with backend developers and QA teams, providing support where necessary to maintain quality and meet deadlines.}
-\resumeItemListEnd
-\resumeItemListTitle{Achievements:}
-\resumeItemListStart
-    \resumeItem{Independently managed various aspects of development, gaining a broad understanding of the full software development process.}
+    \resumeItem{Coordinated 3+ team members through project planning, development, and deployment.}
+    \resumeItem{Implemented features across React web and React Native mobile applications.}
+    \resumeItem{Coordinated with backend engineers and QA on delivery and testing.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React, React Native, Groovy.
 \resumeSubHeadingListEnd
@@ -330,12 +349,8 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Focus: Backend, Support: Frontend)
 \resumeItemListStart
-    \resumeItem{API Development: Implemented authentication and data management with Entity Framework.}
-    \resumeItem{Frontend Support: Assisted frontend developers as needed, helping with frontend-related tasks and resolving any issues.}
-\resumeItemListEnd
-\resumeItemListTitle{Achievements:}
-\resumeItemListStart
-    \resumeItem{Started as a frontend developer and transitioned into a full-stack developer, taking on key responsibilities and gaining valuable experience.}
+    \resumeItem{Implemented authentication and data management APIs with Entity Framework for a school management system.}
+    \resumeItem{Resolved frontend issues and expanded from frontend work into full-stack development.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React, React Native, .NET Core.
 \resumeSubHeadingListEnd
@@ -347,13 +362,8 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Frontend)
 \resumeItemListStart
-    \resumeItem{Google Maps Integration: Integrated the Google Maps API to enable distance tracking functionality within the application.}
-    \resumeItem{Mobile UI Development: Developed and implemented the mobile UI to ensure a functional user experience.}
-\resumeItemListEnd
-\resumeItemListTitle{Achievements:}
-\resumeItemListStart
-    \resumeItem{Successfully integrated the distance tracking API and developed the mobile UI.}
-    \resumeItem{Learned the importance of testing and using mocks to ensure reliability.}
+    \resumeItem{Built a React Native interface for tracking travel distance and earning rewards through quests.}
+    \resumeItem{Integrated the Google Maps API to enable distance tracking from the app.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React Native, Google Maps API.
 \resumeSubHeadingListEnd
@@ -365,13 +375,8 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Frontend)
 \resumeItemListStart
-    \resumeItem{Mobile Development: Built the job marketplace UI based on Figma designs.}
-    \resumeItem{Backend Integration: Assisted in backend tasks by collaborating with backend developers to ensure seamless integration between mobile UI and core features.}
-\resumeItemListEnd
-\resumeItemListTitle{Achievements:}
-\resumeItemListStart
-    \resumeItem{Successfully implemented the mobile UI based on Figma designs, ensuring a smooth user experience.}
-    \resumeItem{Gained valuable knowledge as a mobile developer, learning best practices from my mentor.}
+    \resumeItem{Translated Figma designs into a React Native interface for the cleaning marketplace.}
+    \resumeItem{Integrated the mobile interface with backend services in collaboration with backend engineers.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React Native.
 \resumeSubHeadingListEnd
@@ -383,13 +388,12 @@
 \par
 \resumeItemListTitle{My Responsibility:} (Frontend)
 \resumeItemListStart
-    \resumeItem{Frontend Development: Created the frontend web application following Figma designs, ensuring a functional and responsive user experience.}
-    \resumeItem{Frontend Management: Managed frontend tasks, including task allocation and progress tracking.}
+    \resumeItem{Built a responsive React web app from Figma designs to help students find nearby events.}
+    \resumeItem{Coordinated frontend work with freelancers, assigning tasks and tracking delivery.}
 \resumeItemListEnd
 \resumeItemListTitle{Achievements:}
 \resumeItemListStart
-    \resumeItem{Collaborated closely with the client to define the solution and align development goals.}
-    \resumeItem{Managed frontend development and coordinated with freelancers to ensure timely project completion.}
+    \resumeItem{Worked with the client to define the solution and align development with project goals.}
 \resumeItemListEnd
 \resumeItemListTitle{Technical Stack:} React, Django.
 \resumeSubHeadingListEnd
@@ -402,12 +406,12 @@
 \resumeDesc{A responsive portfolio website built with React and Tailwind CSS, showcasing my projects and skills. Designed to deliver a smooth user experience on both desktop and mobile devices.}
 \resumeItemListTitle{Achievements:}
 \resumeItemListStart
-    \resumeItem{Achieved a Performance score of over 90 on Google PageSpeed Insights.}
+    \resumeItem{Scored above 90 for performance in Google PageSpeed Insights.}
 \resumeItemListEnd
 \resumeItemListTitle{Main Features:} (Frontend)
 \resumeItemListStart
-    \resumeItem{Responsive Design: Optimized for all screen sizes with Tailwind CSS, providing an engaging experience on both desktop and mobile.}
-    \resumeItem{Deployed with Vercel: Hosted on Vercel with automatic updates on every Git commit.}
+    \resumeItem{Built a responsive React and Tailwind CSS portfolio for desktop and mobile.}
+    \resumeItem{Automated portfolio deployments on Vercel with every Git commit.}
 \resumeItemListEnd
 \resumeItemListTitle{Objective:} Created a responsive and visually appealing website to showcase my projects, skills, and experience.
 \par
@@ -421,11 +425,9 @@
 \resumeDesc{A decentralized application (DApp) that combines a React frontend with a smart contract using Solidity, allowing users to interact with the Ethereum blockchain.}
 \resumeItemListTitle{Main Features:} (Full-Stack)
 \resumeItemListStart
-    \resumeItem{Smart Contract Development: Created using Hardhat, enabling deployment and testing on the Ethereum network.}
-    \resumeItem{Blockchain Interaction: Users can interact with smart contract functions directly from the React frontend.}
-    \resumeItem{Wallet Connection: Integrates Rainbow to connect MetaMask for user authentication and transaction handling.}
-    \resumeItem{Testnet Support: Allows users to make presale transactions through the Sepolia testnet.}
-    \resumeItem{Objective: Developed a full-stack web3 application integrating React with smart contracts using Hardhat and wallet connectivity.}
+    \resumeItem{Built and tested a Solidity presale contract with Hardhat and deployed it to Sepolia.}
+    \resumeItem{Connected the React interface to the contract so users could purchase testnet tokens.}
+    \resumeItem{Integrated Rainbow and MetaMask for wallet connection and presale transactions.}
 \resumeItemListEnd
 \resumeItemListTitle{Objective:} Developed a full-stack web3 application integrating React with smart contracts using Hardhat and wallet connectivity.
 \par
